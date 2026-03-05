@@ -1,0 +1,2 @@
+INFO    2023-09-09 21:29:26,132 [main] base.BaseTest  - OR Properties file loaded !!!
+INFO    2023-09-09 21:29:26,138 [main] base.BaseTest  - Config Properties file loaded !!!
